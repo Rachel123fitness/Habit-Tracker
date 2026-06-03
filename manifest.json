@@ -1,0 +1,8 @@
+{
+"name":"Habit Tracker Pro",
+"short_name":"Habits",
+"display":"standalone",
+"background_color":"#08111f",
+"theme_color":"#08111f",
+"start_url":"./index.html"
+}
